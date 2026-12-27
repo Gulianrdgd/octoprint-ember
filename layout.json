@@ -1,0 +1,22 @@
+{
+  "addWebCamZoom": true, "centerTopIcons": true, "compactMenu": true, "compressTempControls": true,
+  "disableTermInactive": false, "filesFullHeight": true, "fixedFooter": true, "fixedHeader": true,
+  "fluidLayout": true, "gcodeFullWidth": false, "gcodeZoom": 3, "hideGraphBackground": true, "hideMainCam": false,
+  "mainTabs": [
+    ["control_link", true, false, "fas fa-gamepad", true, false],
+    ["temp_link", true, false, "fas fa-thermometer-half", true, false],
+    ["gcode_link", true, false, "fas fa-layer-group", true, false],
+    ["tab_plugin_dashboard_link", true, false, false, "textOnly", "#000000"],
+    ["tab_plugin_prettygcode_link", true, false, false, "textOnly", "#000000"],
+    ["tab_plugin_bedlevelvisualizer_link", true, false, false, "textOnly", "#000000"],
+    ["term_link", true, false, "fas fa-terminal", true, false],
+    ["timelapse_link", false, false, "fas fa-film", true, false]
+  ],
+  "mainTabsCustomize": true, "mainTabsIconSize": "", "navbarplugintempfix": true, "responsiveMode": true,
+  "rows": [
+    {"_00#state_wrapper": true, "_01#sidebar_plugin_tempoverride_wrapper": true, "_02#files_wrapper": true, "_03#sidebar_plugin_action_command_notification_wrapper": true, "_04#UICWebCamWidget": false},
+    {"_00div.UICmainTabs": true},
+    {"_00#UICTempWidget": true, "_01#UICGcodeVWidget": true, "_02#connection_wrapper": true, "_03#sidebar_plugin_firmware_check_warning_wrapper": false, "_04#sidebar_plugin_firmware_check_info_wrapper": false}
+  ],
+  "saveAccordions": true, "theme": "discorded", "themeLocal": false, "webcamzoomtype": "float", "widths": ["3", "6", "3"]
+}
